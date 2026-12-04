@@ -1,0 +1,10 @@
+teamId,teamType,teamName,category,institution,state,leaderName,leaderStudentId,members,extraInfo,score1,score2,score3,score4
+201,UNIVERSITY,Good Team One,Cybersecurity,UTM,Johor,Ali Hassan,S2101,Sara Lee:S2102,Faculty of Computing,3,4,3,4
+abc,UNIVERSITY,Bad Id Team,Web Development,UM,Selangor,Bob Tan,S2201,,Faculty of Engineering,3,3,3,3
+203,UNIVERSITY,Score Too High,Web Development,UM,Selangor,Cara Wong,S2301,,Faculty of Engineering,3,7,3,3
+204,UNIVERSITY,Missing Fields,Cybersecurity,UTM
+201,COLLEGE,Duplicate Id Team,Mobile Applications,SEGi College,Selangor,Dan Lim,S2501,,Diploma in IT,2,2,2,2
+206,UNIVERSITY,,Artificial Intelligence,USM,Penang,Eva Chin,S2601,,Faculty of Computing,4,4,4,4
+207,COLLEGE,Negative Score,Mobile Applications,Sunway College,Selangor,Farid Zain,S2701,,Diploma in IT,3,-1,3,3
+209,SCHOOL,Unknown Type,Cybersecurity,UTP,Perak,Hana Omar,S2901,,Faculty of Computing,4,4,4,4
+208,COLLEGE,Good Team Two,Artificial Intelligence,INTI College,Negeri Sembilan,Gina Lau,S2801,Hui Min:S2802,Foundation in Computing,5,4,4,5
