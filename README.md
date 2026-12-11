@@ -182,7 +182,7 @@ The submitted project report is available in the repository as `SCSJ2400312.Boud
 ## Author
 
 **Meriem Boudebza**
-
+BSc Computer Science (AI), SEGi University / University of Hertfordshire
 Bachelor of Computer Science  
 SEGi University & Colleges
 
