@@ -1,0 +1,66 @@
+commit 3c365a34559df62e53e9f0081561e4e8a42383fa
+Author: Meriem Boudebza <scsj2400312@segi4u.my>
+Date:   2026-11-10 06:11:55 +0000
+
+    Fix default data file name in TeamManager (it pointed at Teams.csv after a rename)
+
+commit ef12226e533aaf1eda8a5b7065b50c40408da559
+Author: Meriem Boudebza <scsj2400312@segi4u.my>
+Date:   2026-11-09 10:50:16 +0000
+
+    Add README with compile and run instructions
+
+commit af2cdadd5ff8ba931b4b924ab04b35fbb0fa4bcf
+Author: Meriem Boudebza <scsj2400312@segi4u.my>
+Date:   2026-11-09 10:48:52 +0000
+
+    Stage 6: TeamController (MVC), Close button writes report, TeamManager opens the GUI
+
+commit 38e76c4dd1ad143aa4da58474ea61a18c2bb53f9
+Author: Meriem Boudebza <scsj2400312@segi4u.my>
+Date:   2026-11-09 10:48:52 +0000
+
+    Stage 6: GUI views (table, scores, details) and the observable TeamModel, hand-coded Swing
+
+commit 3c5723d5436ceebe5ec96bd9fcb1b8e8709c4729
+Author: Meriem Boudebza <scsj2400312@segi4u.my>
+Date:   2026-11-08 13:12:42 +0000
+
+    Stage 6: refactor HackathonTeam into abstract Team with UniversityTeam and CollegeTeam; CSV gets teamType and extraInfo
+
+commit b954c93bea9de6b431832790c7cca18b609663b5
+Author: Meriem Boudebza <scsj2400312@segi4u.my>
+Date:   2026-11-08 13:11:46 +0000
+
+    Stage 5: report writer, TeamManager with ID lookup, error-check demo
+
+commit 7b86c5cc2e6c5ac0b5898b21382390fe3ee865c2
+Author: Meriem Boudebza <scsj2400312@segi4u.my>
+Date:   2026-11-08 13:11:46 +0000
+
+    Stage 5: TeamList with ArrayList, search, remove, summary statistics and frequency report
+
+commit aaebfb98806c7eeb1374486dc186c8d473763d34
+Author: Meriem Boudebza <scsj2400312@segi4u.my>
+Date:   2026-11-08 13:11:46 +0000
+
+    Stage 5: team CSV (12 teams), a file with deliberate errors, and the line-by-line CSV reader
+
+commit b44f1615f4880e2ce51f4abdf459d1433d7f2dbf
+Author: Meriem Boudebza <scsj2400312@segi4u.my>
+Date:   2026-11-08 13:11:10 +0000
+
+    Stage 4: score array (4 criteria, 0-5), weighted overall score, tester main
+
+commit 7ca30dde95f582026943dbbb43da301fc55586ef
+Author: Meriem Boudebza <scsj2400312@segi4u.my>
+Date:   2026-11-08 13:10:13 +0000
+
+    Stage 4: HackathonTeam with constructor, getters/setters, placeholder overall score and details methods
+
+commit bd1637577d8326a97a98035c8ef11abfb1539e38
+Author: Meriem Boudebza <scsj2400312@segi4u.my>
+Date:   2026-11-08 13:10:02 +0000
+
+    Stage 4: project skeleton and the Name, Participant and TeamLeader classes
+
